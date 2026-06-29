@@ -1,0 +1,22 @@
+{
+  "name": "model-router",
+  "owner": {
+    "name": "Gabriel Zavelinski"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the model-router plugin."
+  },
+  "plugins": [
+    {
+      "name": "model-router",
+      "description": "Cost-aware model routing: route cheap subtasks to Sonnet/Haiku, reserve Opus for hard work.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Gabriel Zavelinski"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Zavelinski/model-router"
+    }
+  ]
+}

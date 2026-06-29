@@ -1,0 +1,21 @@
+{
+  "name": "model-router",
+  "version": "0.1.0",
+  "description": "Cost-aware model routing for Claude Code: classify each subtask and route cheap work (search, boilerplate, docs, renames) to Sonnet/Haiku, reserve Opus for design, hard debugging, and final verification.",
+  "author": {
+    "name": "Gabriel Zavelinski"
+  },
+  "homepage": "https://github.com/Zavelinski/model-router",
+  "repository": "https://github.com/Zavelinski/model-router",
+  "license": "MIT",
+  "keywords": [
+    "model-routing",
+    "cost",
+    "tokens",
+    "sonnet",
+    "haiku",
+    "opus",
+    "claude-code",
+    "orchestration"
+  ]
+}
