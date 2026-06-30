@@ -1,5 +1,10 @@
 # model-router
 
+[![License: MIT](https://img.shields.io/github/license/Zavelinski/model-router)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/Zavelinski/model-router?style=flat)](https://github.com/Zavelinski/model-router/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/Zavelinski/model-router)](https://github.com/Zavelinski/model-router/commits)
+[![Claude Code skill](https://img.shields.io/badge/Claude%20Code-skill-8A2BE2)](https://claude.com/claude-code)
+
 Cost-aware model routing for Claude Code. Route cheap subtasks (search, boilerplate, docs, renames) to Sonnet/Haiku and reserve Opus for design, hard debugging, and final verification, instead of paying top-tier price for mechanical work.
 
 ## Why
@@ -12,17 +17,23 @@ A community datapoint: a Sonnet sub-agent for low-complexity work cut cost ~50% 
 
 Skill-only by design: no always-on session overlay, so it adds zero per-session token cost.
 
-## Install (Claude Code, local directory marketplace)
+## Install
 
-```jsonc
-// ~/.claude/settings.json
-"extraKnownMarketplaces": {
-  "model-router": { "source": { "source": "directory", "path": "C:\\Users\\<you>\\model-router" } }
-},
-"enabledPlugins": { "model-router@model-router": true }
+### Option 1 — claude-code-skills marketplace (recommended)
+
+```bash
+/plugin marketplace add Zavelinski/claude-code-skills
+/plugin install model-router@claude-code-skills
 ```
 
-Or after publishing: `"source": { "source": "github", "repo": "<you>/model-router" }`.
+Update later with `/plugin marketplace update claude-code-skills`.
+
+### Option 2 — standalone marketplace
+
+```bash
+/plugin marketplace add Zavelinski/model-router
+/plugin install model-router@model-router
+```
 
 ## Usage
 
@@ -35,3 +46,7 @@ A skill cannot silently change the main session model; routing is applied throug
 ## License
 
 MIT
+
+---
+
+Part of the **[claude-code-skills](https://github.com/Zavelinski/claude-code-skills)** collection: a suite of focused, original Claude Code skills.
